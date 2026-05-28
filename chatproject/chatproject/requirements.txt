@@ -1,0 +1,9 @@
+django>=4.2
+djangorestframework
+daphne
+channels
+channels-redis
+django-cors-headers
+Pillow
+python-dotenv
+anthropic
